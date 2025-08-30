@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <!-- Common Versioning -->
+    <Version>0.0.1</Version>
+    <AssemblyVersion>0.0.1.0</AssemblyVersion>
+    <FileVersion>0.0.1.0</FileVersion>
+    <PackageVersion>0.0.1</PackageVersion>
+    <Authors>BritishBuddha</Authors> <!-- Optional for NuGet -->
+    <Company>Sumners</Company>
+  </PropertyGroup>
+</Project>

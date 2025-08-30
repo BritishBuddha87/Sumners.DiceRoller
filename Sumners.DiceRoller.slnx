@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Solution Files/">
+    <File Path="LICENCE" />
+    <File Path="README.md" />
+    <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/src/">
+  </Folder>
+  <Folder Name="/src/Core/">
+    <Project Path="src/Sumners.DiceRoller.Application/Sumners.DiceRoller.Application.csproj" />
+    <Project Path="src/Sumners.DiceRoller.Domain/Sumners.DiceRoller.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/External/">
+    <Project Path="src/Sumners.DiceRoller.API/Sumners.DiceRoller.API.csproj" />
+    <Project Path="src/Sumners.DiceRoller.Infrastructure/Sumners.DiceRoller.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/Sumners.DiceRoller.IntegrationTests/Sumners.DiceRoller.IntegrationTests.csproj" />
+    <Project Path="tests/Sumners.DiceRoller.UnitTests/Sumners.DiceRoller.UnitTests.csproj" />
+  </Folder>
+</Solution>

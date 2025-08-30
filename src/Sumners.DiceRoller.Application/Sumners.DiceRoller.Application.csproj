@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>true</IsPackable>
+    <IncludeReferencedProjects>true</IncludeReferencedProjects>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Behaviors\**" />
+    <Compile Remove="DTOs\**" />
+    <Compile Remove="Validators\**" />
+    <EmbeddedResource Remove="Behaviors\**" />
+    <EmbeddedResource Remove="DTOs\**" />
+    <EmbeddedResource Remove="Validators\**" />
+    <None Remove="Behaviors\**" />
+    <None Remove="DTOs\**" />
+    <None Remove="Validators\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\CoinFlip\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sumners.DiceRoller.Domain\Sumners.DiceRoller.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

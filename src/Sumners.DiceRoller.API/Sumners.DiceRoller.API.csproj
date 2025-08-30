@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <IncludeReferencedProjects>true</IncludeReferencedProjects>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IsPackable>true</IsPackable>
+
+    <!-- pulled from Directory.Build.props -->
+    <Version>$(Version)</Version>
+    <PackageId>Sumners.DiceRoller.API</PackageId>
+    <Description>Public-facing API for modular dice rolling features. Includes services, requests, responses, and mapping logic.</Description>
+    <PackageTags>dice ttrpg d20 dnd api</PackageTags>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <Title>Sumners Dice Roller</Title>
+    <PackageProjectUrl>https://github.com/BritishBuddha87/Sumners.DiceRoller</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/BritishBuddha87/Sumners.DiceRoller</RepositoryUrl>
+    <PackageIcon>Sumners_d4.jpg</PackageIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Interfaces\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sumners.DiceRoller.Infrastructure\Sumners.DiceRoller.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Sumners_d4.jpg" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>
